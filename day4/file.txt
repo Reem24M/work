@@ -3,3 +3,9 @@ git add .
 git commit -m "add the file"
 git status 
 git push origin main
+--------------------------------------
+cd ..
+mkdir work
+mkdir day4
+ni file.txt
+and to show the text in the file -> cat file.txt
